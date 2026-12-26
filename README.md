@@ -2,7 +2,7 @@
 
 A complete ramen recipe in a single sentence, written by `main.py` (Python standard library only) to `/output/entry.txt`.
 
-Competition: https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636
+Competition: https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636
 
 ![make.fun competition](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)
 ![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/Siriusbounty/ramen-sirius-20261226/rank.svg)
